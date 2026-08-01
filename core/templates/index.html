@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión Escolar - Inicio</title>
+</head>
+<body style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f7fafc; margin: 0; padding: 0; color: #2d3748; display: flex; justify-content: center; align-items: center; min-height: 100vh;">
+
+    <div style="max-width: 650px; width: 100%; padding: 30px; box-sizing: border-box;">
+        
+        <!-- Encabezado Principal -->
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h1 style="color: #1a365d; margin: 0 0 10px 0; font-size: 28px; font-weight: 700;">Gestión Escolar</h1>
+            <p style="color: #718096; margin: 0; font-size: 15px;">Panel de Administración y Control Académico</p>
+            <hr style="border: 0; border-top: 2px solid #e2e8f0; margin-top: 20px; width: 60px;">
+        </div>
+
+        <!-- Contenedor del Menú / Opciones -->
+        <div style="display: flex; flex-direction: column; gap: 15px;">
+
+            <!-- Opción 1: Registro de Alumnos -->
+            <a href="/alumnos/" style="text-decoration: none; display: flex; align-items: center; background-color: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.02); border-left: 5px solid #3182ce; transition: transform 0.2s ease, box-shadow 0.2s ease;">
+                <div style="flex-grow: 1;">
+                    <h3 style="margin: 0 0 5px 0; color: #2b6cb0; font-size: 16px;">Registro de Alumnos</h3>
+                    <p style="margin: 0; color: #718096; font-size: 13px;">Consulta la lista general y el estado de alumnos activos en los grupos.</p>
+                </div>
+                <div style="color: #3182ce; font-weight: bold; font-size: 20px; padding-left: 10px;">&rarr;</div>
+            </a>
+
+            <!-- Opción 2: Tabla de Materias y Profesores -->
+            <a href="/materias/" style="text-decoration: none; display: flex; align-items: center; background-color: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.02); border-left: 5px solid #2c5282; transition: transform 0.2s ease, box-shadow 0.2s ease;">
+                <div style="flex-grow: 1;">
+                    <h3 style="margin: 0 0 5px 0; color: #2c5282; font-size: 16px;">Tabla de Materias y Profesores</h3>
+                    <p style="margin: 0; color: #718096; font-size: 13px;">Revisa las materias ofertadas, créditos asignados y los docentes responsables (Grid/Table).</p>
+                </div>
+                <div style="color: #2c5282; font-weight: bold; font-size: 20px; padding-left: 10px;">&rarr;</div>
+            </a>
+
+            <!-- Opción 3: Registro de Libros -->
+            <a href="/libros/" style="text-decoration: none; display: flex; align-items: center; background-color: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.02); border-left: 5px solid #38a169; transition: transform 0.2s ease, box-shadow 0.2s ease;">
+                <div style="flex-grow: 1;">
+                    <h3 style="margin: 0 0 5px 0; color: #2f855a; font-size: 16px;">Biblioteca Digital</h3>
+                    <p style="margin: 0; color: #718096; font-size: 13px;">Consulta el catálogo de libros registrados, sus autores e ISBN.</p>
+                </div>
+                <div style="color: #38a169; font-weight: bold; font-size: 20px; padding-left: 10px;">&rarr;</div>
+            </a>
+
+            <!-- Opción 4: Panel de Administración -->
+            <a href="/admin/" style="text-decoration: none; display: flex; align-items: center; background-color: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.02); border-left: 5px solid #e53e3e; transition: transform 0.2s ease, box-shadow 0.2s ease;">
+                <div style="flex-grow: 1;">
+                    <h3 style="margin: 0 0 5px 0; color: #c53030; font-size: 16px;">Administrar Gestión Escolar</h3>
+                    <p style="margin: 0; color: #718096; font-size: 13px;">Accede al panel nativo de Django para insertar, modificar o eliminar registros de la base de datos.</p>
+                </div>
+                <div style="color: #e53e3e; font-weight: bold; font-size: 20px; padding-left: 10px;">&rarr;</div>
+            </a>
+
+        </div>
+
+        <!-- Pie de página informativo -->
+        <div style="text-align: center; margin-top: 40px; color: #a0aec0; font-size: 11px; letter-spacing: 0.5px;">
+            <p>Materia: Desarrollo Backend I &bull; Práctica ORM & SQLite</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

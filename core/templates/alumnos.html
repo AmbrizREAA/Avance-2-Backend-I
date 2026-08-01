@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sesión 9 - Base de Datos Dinámica</title>
+</head>
+<body style="font-family: sans-serif; padding: 20px; background-color: #f7fafc;">
+
+    <h2 style="color: #2b6cb0;">Lista de Estudiantes Activos (Uso de .filter)</h2>
+    <ul>
+        {% for alumno in activos %}
+            <li style="margin-bottom: 8px;">
+                <strong>{{ alumno.nombre }}</strong> 
+                (Matrícula: {{ alumno.matricula }}) - 
+                Ubicación Académica: <u>{{ alumno.grupo.nombre }}</u>
+            </li>
+        {% empty %}
+            <li>No existen registros de estudiantes activos en el sistema.</li>
+        {% endfor %}
+    </ul>
+
+    <form method="=POST" action="{% url 'logout' %}">
+        {% csrf_token %}
+        <button type="submit">Cerrar Sesión</button>
+    </form>
+
+</body>
+</html>

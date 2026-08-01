@@ -1,0 +1,20 @@
+# Entorno virtual
+env/
+
+# Base de datos local (SQLite)
+db.sqlite3
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de entorno / configuración local
+.env
+
+# Archivos estáticos recolectados (collectstatic)
+staticfiles/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db

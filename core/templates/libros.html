@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca Digital - Registro de Libros</title>
+</head>
+<body style="font-family: sans-serif; padding: 30px; background-color: #f7fafc; color: #2d3748;">
+
+    <div style="max-width: 900px; margin: 0 auto;">
+        
+        <h2 style="color: #2c5282; margin-bottom: 5px; border-left: 4px solid #4299e1; padding-left: 10px;">
+            Control de Libros Registrados
+        </h2>
+        <p style="color: #718096; margin-bottom: 25px; font-size: 14px;">
+            Visualización de registros cargados desde la adminsitracion de Django.
+        </p>
+        
+        <table style="width: 100%; border-collapse: collapse; background-color: white; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-radius: 8px; overflow: hidden;">
+            
+            <thead>
+                <tr style="background-color: #2c5282; color: white; text-align: left;">
+                    <th style="padding: 15px; font-size: 14px; text-transform: uppercase;">Nombre</th>
+                    <th style="padding: 15px; font-size: 14px; text-transform: uppercase;">Autor</th>
+                    <th style="padding: 15px; font-size: 14px; text-transform: uppercase;">ISBN</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for libro in libros %}
+                    <tr style="border-bottom: 1px solid #e2e8f0;">
+                        <td style="padding: 15px; font-weight: bold; color: #4a5568;">{{ libro.nombre }}</td>
+                        <td style="padding: 15px; color: #2d3748;">{{ libro.autor }}</td>
+                        <td style="padding: 15px; color: #718096; font-size: 13px;">{{ libro.isbn }}</td>
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="3" style="padding: 30px; text-align: center; color: #a0aec0; font-style: italic;">
+                            No existen registros de libros creados en el sistema.
+                        </td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+
+        </table>
+
+        <div style="margin-top: 20px; text-align: right;">
+            <a href="{% url 'logout' %}" style="color: #e53e3e; text-decoration: none; font-size: 14px; font-weight: bold;">
+                Cerrar sesión
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>

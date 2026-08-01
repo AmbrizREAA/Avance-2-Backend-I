@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Práctica - Registro de Materias</title>
+</head>
+<body style="font-family: sans-serif; padding: 30px; background-color: #f7fafc; color: #2d3748;">
+
+    <div style="max-width: 900px; margin: 0 auto;">
+        
+        <h2 style="color: #2c5282; margin-bottom: 5px; border-left: 4px solid #4299e1; padding-left: 10px;">
+            Control de Materias Ofertadas
+        </h2>
+        <p style="color: #718096; margin-bottom: 25px; font-size: 14px;">
+            Visualización de registros cargados dinámicamente desde SQLite (Pintado en GRID / Table).
+        </p>
+        
+        <table style="width: 100%; border-collapse: collapse; background-color: white; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-radius: 8px; overflow: hidden;">
+            
+            <thead>
+                <tr style="background-color: #2c5282; color: white; text-align: left;">
+                    <th style="padding: 15px; font-size: 14px; text-transform: uppercase;">Código</th>
+                    <th style="padding: 15px; font-size: 14px; text-transform: uppercase;">Nombre de la Materia</th>
+                    <th style="padding: 15px; font-size: 14px; text-transform: uppercase;">Créditos</th>
+                    <th style="padding: 15px; font-size: 14px; text-transform: uppercase;">Profesor Asignado</th>
+                    <th style="padding: 15px; font-size: 14px; text-transform: uppercase;">Contacto Profesor</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for materia in materias %}
+                    <tr style="border-bottom: 1px solid #e2e8f0;">
+                        <td style="padding: 15px; font-weight: bold; color: #4a5568;">{{ materia.codigo }}</td>
+                        <td style="padding: 15px; color: #2d3748;">{{ materia.nombre }}</td>
+                        <td style="padding: 15px; color: #4a5568;">{{ materia.creditos }} pts</td>
+                        <td style="padding: 15px; color: #2b6cb0; font-weight: 500;">{{ materia.profesor.nombre }}</td>
+                        <td style="padding: 15px; color: #718096; font-size: 13px;">{{ materia.profesor.correo }}</td>
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="5" style="padding: 30px; text-align: center; color: #a0aec0; font-style: italic;">
+                            No existen registros de materias creadas en el sistema.
+                        </td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+
+        </table>
+
+        <div style="margin-top: 20px; text-align: right;">
+            <a href="/alumnos/" style="color: #4299e1; text-decoration: none; font-size: 14px; font-weight: bold;">
+                &larr; Volver a Lista de Alumnos
+            </a>
+        </div>
+
+        <div style="margin-top: 20px; text-align: right;">
+            <a href="/admin/" style="color: #4299e1; text-decoration: none; font-size: 14px; font-weight: bold;">
+                &larr; Administrar base de datos
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
